@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+/* Additional custom styles */
+body {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  font-family: "Inter", sans-serif;
+}
+
+.pokemon-type-normal {
+  background-color: #a8a878;
+}
+.pokemon-type-fire {
+  background-color: #f08030;
+}
+.pokemon-type-water {
+  background-color: #6890f0;
+}
+.pokemon-type-grass {
+  background-color: #78c850;
+}
+.pokemon-type-electric {
+  background-color: #f8d030;
+}
+.pokemon-type-ice {
+  background-color: #98d8d8;
+}
+.pokemon-type-fighting {
+  background-color: #c03028;
+}
+.pokemon-type-poison {
+  background-color: #a040a0;
+}
+.pokemon-type-ground {
+  background-color: #e0c068;
+}
+.pokemon-type-flying {
+  background-color: #a890f0;
+}
+.pokemon-type-psychic {
+  background-color: #f85888;
+}
+.pokemon-type-bug {
+  background-color: #a8b820;
+}
+.pokemon-type-rock {
+  background-color: #b8a038;
+}
+.pokemon-type-ghost {
+  background-color: #705898;
+}
+.pokemon-type-dark {
+  background-color: #705848;
+}
+.pokemon-type-dragon {
+  background-color: #7038f8;
+}
+.pokemon-type-steel {
+  background-color: #b8b8d0;
+}
+.pokemon-type-fairy {
+  background-color: #f0b6bc;
+}
+
+/* Animation for battle sequence */
+@keyframes attack {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(15px);
+  }
+  50% {
+    transform: translateX(0);
+  }
+  75% {
+    transform: translateX(-15px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.attack-animation {
+  animation: attack 0.5s ease-in-out;
+}
+
+@keyframes damage {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.damage-animation {
+  animation: damage 0.5s ease-in-out;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
